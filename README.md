@@ -1,16 +1,57 @@
-<p align="center"><img src="https://scontent.fblr2-2.fna.fbcdn.net/v/t39.30808-6/294687068_451407793661503_4861345749088177119_n.png?_nc_cat=100&ccb=1-7&_nc_sid=e3f864&_nc_ohc=08vq7Q4VBG4AX9Qhn-w&_nc_oc=AQm6zKl5IuqcfUYPwkhFrTVDwHZUShUpxaDaTecRUiUtcKDB17sAI0x9K4yTb1UKwsU&_nc_ht=scontent.fblr2-2.fna&oh=00_AfBAQ9o5mzdKCo6lLLi_cSFg3IkWd04JZnRi6biioeN5aA&oe=63B6B9BB"></p>
-<h1 align="center">Hi 👋, I'm Manohar Siriki</h1>
-<h3 align="center">I am a Salesforce Developer and enthusiast from India. I am passionate about Cloud technologies and love to code in my free time.</h3>
+# Hi, I'm Manohar Siriki 👋
 
-- 🔭 I’m currently working on **Salesforce HealthCloud**
+### Salesforce Technical Architect | Enterprise Architecture | Health Cloud
 
-- 💬 Ask me about **Salesforce Sales/Service/Health Cloud and Java development**
+I'm a **Salesforce Technical Architect with 12.5 years of overall IT experience**, specializing in designing and delivering scalable enterprise solutions on the Salesforce platform.
 
-- 📫 How to reach me **manoharsiriki@gmail.com**
+My expertise spans Salesforce architecture, healthcare technology, enterprise integrations, platform engineering, and technical leadership. I focus on translating complex business requirements into secure, reusable, and maintainable technical solutions.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+With hands-on experience across Salesforce Health Cloud, Service Cloud, Apex, Lightning Web Components, and enterprise integration frameworks, I enjoy solving complex architectural challenges while enabling engineering teams to deliver high-quality solutions.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> </p>
+---
+
+### 🏗️ Architecture & Technical Expertise
+
+- **Salesforce Clouds:** Health Cloud, Service Cloud, Sales Cloud, Experience Cloud, Data Cloud
+- **Solution Architecture:** Enterprise Architecture, Application Architecture, Data Architecture, Sharing & Visibility Architecture
+- **Development:** Apex, Lightning Web Components (LWC), JavaScript, SOQL, Asynchronous Apex
+- **Integration Architecture:** REST APIs, API Gateway, Enterprise Integration Patterns
+- **Framework Engineering:** Reusable REST API Frameworks, Notification Engine Frameworks, Shared Platform Services
+- **DevOps & Engineering:** Salesforce DX, 2GP Packaging, CumulusCI, Copado, Azure DevOps
+- **Security & Compliance:** Salesforce Security Architecture, Record-Level Sharing, HIPAA-aware solution design
+
+### 💼 Professional Focus
+
+- Designing scalable Salesforce enterprise architectures.
+- Architecting healthcare solutions using Salesforce Health Cloud.
+- Engineering reusable integration and notification frameworks.
+- Leading technical teams and driving architectural decisions.
+- Establishing engineering standards and conducting technical design reviews.
+- Building secure, maintainable, and performance-oriented solutions.
+
+### 🏅 Salesforce Certifications
+
+- Salesforce Certified Application Architect
+- Salesforce Certified Platform Developer II
+- Salesforce Certified Platform Developer I
+- Salesforce Certified Platform App Builder
+- Salesforce Certified Administrator
+- Salesforce Certified Data Architect
+- Salesforce Certified Sharing and Visibility Architect
+- Salesforce Certified Data Cloud Consultant
+- Salesforce Certified OmniStudio Consultant
+- Salesforce Certified OmniStudio Developer
+- Salesforce Certified JavaScript Developer I
+- Salesforce AI Associate
+
+### 🛠️ Technology Stack
+
+`Salesforce` `Health Cloud` `Service Cloud` `Apex` `LWC` `JavaScript` `SOQL` `REST APIs` `Data Cloud` `OmniStudio` `Salesforce DX` `2GP` `CumulusCI` `Copado` `Azure DevOps` `Git`
+
+### 🤝 Let's Connect
+
+I'm interested in Salesforce architecture, healthcare technology, enterprise integration patterns, platform engineering, and building scalable solutions.
+
+---
+
+*"Great architecture is not just about solving today's problems. It's about building systems that are ready for tomorrow."*
