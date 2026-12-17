@@ -32,6 +32,7 @@ With hands-on experience across Salesforce Health Cloud, Service Cloud, Apex, Li
 ### 🏅 Salesforce Certifications
 
 - Salesforce Certified Application Architect
+- Salesforce Certified Agentforce Specialist
 - Salesforce Certified Platform Developer II
 - Salesforce Certified Platform Developer I
 - Salesforce Certified Platform App Builder
