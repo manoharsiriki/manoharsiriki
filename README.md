@@ -1,6 +1,6 @@
 # Hi, I'm Manohar Siriki 👋
 
-### Salesforce Technical Architect | Enterprise Architecture | Health Cloud
+### Salesforce Technical Architect | Enterprise Architecture | Health Cloud | Agentforce Legend
 
 I'm a **Salesforce Technical Architect with 12.5 years of overall IT experience**, specializing in designing and delivering scalable enterprise solutions on the Salesforce platform.
 
@@ -12,7 +12,7 @@ With hands-on experience across Salesforce Health Cloud, Service Cloud, Apex, Li
 
 ### 🏗️ Architecture & Technical Expertise
 
-- **Salesforce Clouds:** Health Cloud, Service Cloud, Sales Cloud, Experience Cloud, Data Cloud
+- **Salesforce Clouds:** Health Cloud, Service Cloud, Sales Cloud, Experience Cloud, Data Cloud, Agentforce Legend
 - **Solution Architecture:** Enterprise Architecture, Application Architecture, Data Architecture, Sharing & Visibility Architecture
 - **Development:** Apex, Lightning Web Components (LWC), JavaScript, SOQL, Asynchronous Apex
 - **Integration Architecture:** REST APIs, API Gateway, Enterprise Integration Patterns
